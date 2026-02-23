@@ -1,0 +1,21 @@
+I am writing to apply for this position using a purely functional approach.
+Accordingly, this letter is immutable: once written, it shall not be modified, only mapped, filtered, or reduced.
+
+My interest in this role was discovered via a lazy evaluation of available opportunities. Upon forcing evaluation, the result was Optional.of(thisPosition), which I then flatMapped into an application.
+
+I am particularly drawn to your appreciation for Streams, Optionals, and Functional Programming, as I, too, believe that null is a moral failure rather than a language feature. My code does not throw NullPointerExceptions; it merely fails to exist meaningfully.
+
+I strongly embrace:
+- Immutability, because changing state is how bugs are born
+- Composition, because functions should form meaningful relationships without side effects
+- Closures, because variables deserve to be remembered even after their scope has ended
+- Monads, because sometimes life needs structure, context, and a bind
+
+In my programming philosophy, loops are just Streams that haven’t achieved enlightenment yet, and debugging is simply pattern-matching against reality.
+
+If selected, I promise to:
+- Replace all if statements with expressive map, filter, and orElseThrow
+- Respect referential transparency both in code and in life
+- Never mutate shared state, especially during group projects
+
+Thank you for taking the time to evaluate this application. I trust that you will reduce all candidates using a pure function with no side effects and a deterministic outcome.
